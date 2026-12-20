@@ -78,11 +78,21 @@ Pinned single thread (`OMP/OPENBLAS/MKL/NUMEXPR=1`), Intel Core Ultra 7 255H, Li
 
 ---
 
-## Raw COCO Archives on Zenodo (SHA-256 Verified)
+## Raw COCO Archives (GitHub + Zenodo, SHA-256 Verified)
 
-- [`inZOR-OPT_bbob.tgz`](https://zenodo.org/records/25450289/files/inZOR-OPT_bbob.tgz?download=1) — `a6d5fef9ff72600b47081716331fd58a5d3dd8e1576ed17051c975fc36785caa`
-- [`inZOR-OPT_bbob-boxed.tgz`](https://zenodo.org/records/25450289/files/inZOR-OPT_bbob-boxed.tgz?download=1) — `1e458fe904c5fd6d1474dc2d6431d2f49e0900b68a5fa81211243857bb7b99d8`
-- [`inZOR-OPT_bbob-noisy.tgz`](https://zenodo.org/records/25450289/files/inZOR-OPT_bbob-noisy.tgz?download=1) — `de7d6ac5c1318687bf73a8783f01faba147f72a6181a4330295c59d8551eac86`
+All three verified `.tgz` archives are stored directly in this repository (`archives/`), attached to [Release `v1.0`](https://github.com/dumitrunovic-svg/inZOR-OPT-COCO/releases/tag/v1.0), and permanently archived on Zenodo ([doi:10.5281/zenodo.25450289](https://doi.org/10.5281/zenodo.25450289)):
+
+| Suite | Datasets | Repo Path | Zenodo Mirror | SHA-256 |
+|---|---:|---|---|---|
+| `bbob` | 144 (24f × 6d) | [`archives/bbob/inZOR-OPT.tgz`](./archives/bbob/inZOR-OPT.tgz) | [Zenodo](https://zenodo.org/records/25450289/files/inZOR-OPT_bbob.tgz?download=1) | `a6d5fef9ff72600b47081716331fd58a5d3dd8e1576ed17051c975fc36785caa` |
+| `bbob-boxed` | 144 (24f × 6d) | [`archives/bbob-boxed/inZOR-OPT.tgz`](./archives/bbob-boxed/inZOR-OPT.tgz) | [Zenodo](https://zenodo.org/records/25450289/files/inZOR-OPT_bbob-boxed.tgz?download=1) | `1e458fe904c5fd6d1474dc2d6431d2f49e0900b68a5fa81211243857bb7b99d8` |
+| `bbob-noisy` | 180 (30f × 6d) | [`archives/bbob-noisy/inZOR-OPT.tgz`](./archives/bbob-noisy/inZOR-OPT.tgz) | [Zenodo](https://zenodo.org/records/25450289/files/inZOR-OPT_bbob-noisy.tgz?download=1) | `de7d6ac5c1318687bf73a8783f01faba147f72a6181a4330295c59d8551eac86` |
+
+Quick independent verification with `cocopp`:
+
+```bash
+python3 -m cocopp archives/bbob/inZOR-OPT.tgz
+```
 
 ## Citation
 
