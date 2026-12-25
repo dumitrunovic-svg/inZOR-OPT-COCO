@@ -1,0 +1,4 @@
+[
+('bbob/inZOR-OPT.tgz', '989cb1f309c017f3897a83dc11561b07e80d8b89be92e3b43a5db61e9f728084', 5781), 
+('bbob-boxed/inZOR-OPT.tgz', '6b3049cde7678e126accbfa51d28cc71fd2fcf66df4517ab2b3b2970c0fbc676', 5769), 
+('bbob-noisy/inZOR-OPT.tgz', '0fb7246f76838baeac5e8738e05fcecd9c0cbb3ac395b4bdddc9c0ac66c8cf06', 7850)]

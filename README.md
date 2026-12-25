@@ -96,6 +96,14 @@ Quick independent verification with `cocopp`:
 python3 -m cocopp archives/bbob/inZOR-OPT.tgz
 ```
 
+Or directly via `cocopp.archiving` (COCO remote archive endpoint):
+
+```python
+import cocopp
+ar = cocopp.archiving.get("https://dumitrunovic-svg.github.io/inZOR-OPT-COCO/archives")
+print(ar)
+```
+
 ## Citation
 
 ```bibtex
